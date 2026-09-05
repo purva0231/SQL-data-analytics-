@@ -42,4 +42,4 @@ FROM cte
 WHERE age = (SELECT DATEDIFF(year, MIN(birthdate), GETDATE()) FROM [gold].[dim_customers])
    OR age = (SELECT DATEDIFF(year, MAX(birthdate), GETDATE()) FROM [gold].[dim_customers]);
 
-   print 'Task 1 Completed' ;
+   print 'Task 2 Completed' ;
